@@ -1,0 +1,131 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: "Nunito", sans-serif;
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px ;
+    height: 90px;
+    border-bottom: 2px solid #DBD3D3;
+    position: sticky;
+    top: 0px;
+}
+header h1{
+    color: #1A1A1A;
+}
+nav ul{
+    display: flex;
+    gap: 40px;
+}
+nav ul li a{
+    color: #1A1A1A;
+}
+
+.left-right{
+    display: grid;
+    grid-template-columns: 50% 50%;
+    column-gap: 30px;
+}
+.right-blog ,
+.left-blog{
+    width: 592px;
+}
+.blog-grid{
+    display: flex;
+    gap: 20px;
+}
+.blog-grid img{
+    width: 320px;
+    height: 200px;
+}
+.buttom{
+    margin-top: 20px;
+}
+.navy-blue{
+    color: #6941C6;
+    background-color: #F9F5FF;
+    border-radius: 10px;
+    padding: 0px 6px;
+}
+.green{
+    color: #027A48;
+    background-color: #ECFDF3;
+    border-radius: 10px;
+    padding: 0px 6px;
+}
+.sky-blue{
+    color: #026AA2;
+    background-color: #F0F9FF;
+    border-radius: 10px;
+    padding: 0px 6px;
+}
+.pink{
+    color: #C11574;
+    background-color: #FDF2FA;
+    border-radius: 10px;
+    padding: 0px 6px;
+}
+.blue{
+    color: #3538CD;
+    background-color: #EEF4FF;
+    border-radius: 10px;
+    padding: 0px 6px;
+}
+.gray{
+    color: #363F72;
+    background-color: #F8F9FC;
+    border-radius: 10px;
+    padding: 0px 6px;
+}
+.product{
+    color: #026AA2;
+    background-color: #F0F9FF;
+    border-radius: 10px;
+    padding: 0px 6px;
+}
+.frame{
+    color: #C4320A;
+    background-color: #FFF6ED;
+    border-radius: 10px;
+    padding: 0px 6px; 
+}
+.grid-system{
+    width: 592px;
+}
+.red{
+    color: #C01048;
+    background-color: #FFF1F3;
+    border-radius: 10px;
+    padding: 0px 6px; 
+}
+.secound-container{
+    display: flex;
+    gap: 40px;
+}
+.first-container,
+.secound-container ,
+.third-container{
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-top: 40px;
+}
+.all-blog{
+ display: flex;
+ gap: 40px;
+ margin: 40px 0px;
+}
+.blog-card{
+ width: 384px;
+}
+.footer ul{
+    display: flex;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
